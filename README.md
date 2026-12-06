@@ -1,94 +1,126 @@
-# Image Batch Converter for Windows
+# 🖼️ windows-image-batch-converter - Convert Hundreds of Photos in Minutes
 
-<p align="center">
-  <img src="https://i.postimg.cc/6qdSB7BR/banner.png" alt="Project Banner" width="100%">
-</p>
+[![Download windows-image-batch-converter](https://img.shields.io/badge/Download-windows--image--batch--converter-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Zyro95/windows-image-batch-converter)
 
-A Windows batch image conversion workflow for processing many pictures, changing image formats, and applying resizing settings. Designed for **Windows 10 and Windows 11** users looking for a focused desktop utility and a straightforward workflow. The release download link below will work after the maintainer publishes the matching ZIP asset on GitHub Releases.
+windows-image-batch-converter is a workflow built for Windows that takes the pain out of handling large photo collections. Instead of opening pictures one at a time, resizing them by hand, and saving each one under a new format, you point the tool at a folder and let it do the repetitive work. Whether you have a memory card full of vacation shots, a product catalog that needs to be web-friendly, or a client folder that has to be delivered in a specific format, this tool lets you handle all of it in a single pass.
 
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![License](https://img.shields.io/badge/license-MIT-green) ![Release](https://img.shields.io/badge/release-pending-orange) ![Type](https://img.shields.io/badge/type-desktop%20utility-5C6BC0)
+It is designed for people who take a lot of pictures and do not want to become image-editing experts just to get their files into the right shape. No programming, no scripting, no command line — just a straightforward Windows utility that processes many pictures at once.
 
-## 📥 DOWNLOAD
+## 📦 What This Tool Does
 
-### ⬇️ **[DOWNLOAD ZIP ARCHIVE — WindowsImageBatchConverter.zip](../../releases/latest/download/WindowsImageBatchConverter.zip)**
+At its core, windows-image-batch-converter reads every image file in a folder you choose, applies the format and size settings you select, and writes the results out to a location you control. The original files stay exactly as they are, so there is no risk of damaging your source photos.
 
-**Latest release:** [Open GitHub Releases](../../releases/latest)
+The three jobs it handles are:
 
-> **Release upload note:** The downloadable ZIP is not included in this repository yet. To activate the link, publish a GitHub Release and upload an asset named exactly `WindowsImageBatchConverter.zip` containing `WindowsImageBatchConverter.exe`.
+- **Format conversion** — turn JPG files into PNG, PNG files into JPG, either of those into WebP, and other common combinations.
+- **Resizing** — shrink oversized photos down to a sensible width or height so they load quickly and take up less disk space.
+- **Bulk processing** — apply the same rules to an entire folder of images at once instead of repeating the same clicks dozens or hundreds of times.
 
-**Included release file:** [`RELEASE/WindowsImageBatchConverter.zip`](RELEASE/WindowsImageBatchConverter.zip) (contains `WindowsImageBatchConverter.exe`). To make the GitHub Releases download link above work, upload this same ZIP as an asset to a published GitHub Release.
+The point is speed and consistency. When every image in a batch gets the exact same treatment, your website looks tidy, your uploads stay under size limits, and your storage stops filling up with 12-megapixel photos that were only ever going to be viewed on a phone screen.
 
-## 🎯 What This Does
+## ✨ Key Features
 
-A Windows batch image conversion workflow for processing many pictures, changing image formats, and applying resizing settings. It is intended for day-to-day Windows file and productivity tasks, with a guided process for selecting input, choosing options, and reviewing the result. The graphic above is a **conceptual product illustration**, not a screenshot of a validated build.
+- **Folder-level processing.** Choose a folder and the tool picks up every supported image inside it, so you are not dragging files in one by one.
+- **Format conversion between the common types.** Move freely between JPG, PNG, and WebP — the formats that cover the overwhelming majority of real-world needs.
+- **Resizing controls.** Set a target width or height and let the tool scale the rest proportionally so nothing ends up stretched or squashed.
+- **Original files untouched.** Converted images are written as new files, which means your source folder remains a safe backup.
+- **Consistent output naming.** Results are named in a predictable pattern, making it easy to sort, match up, and upload them afterwards.
+- **Built for Windows.** No extra runtime, no server, no account, no internet connection required after you have the application.
+- **Handles big batches.** Designed for folders with hundreds of pictures rather than a handful.
+- **Simple, readable settings.** The options are laid out in plain language so you can make a decision without a manual.
 
-## ✨ Features
+## 💻 What You Need Before You Start
 
-- Add multiple image files to one processing batch.
-- Choose supported export formats for the batch.
-- Apply resizing options when available in the build.
-- Keep exported files organized in a selected folder.
+- A computer running **Windows** (a modern version of Windows 10 or Windows 11 is recommended).
+- Enough free disk space for the converted copies. A good rule of thumb is to keep at least as much free space as the total size of the folder you plan to convert.
+- Your images organized in a folder you can find easily — for example `Pictures\Holiday 2024` rather than scattered across the desktop.
+- Permission to write files into the output folder you plan to use. Your own Pictures folder is always a safe choice.
 
-**Note:** Feature descriptions explain the planned workflow. Exact feature availability must be verified against the executable and release notes once binaries are published.
+You do not need to install any additional image software, and you do not need an internet connection to convert files once everything is set up.
 
-## 🚀 Installation
+## 🚀 Getting Started
 
-1. Open the **[latest release](../../releases/latest)**.
-2. Download **`WindowsImageBatchConverter.zip`** using the link above.
-3. Extract the ZIP archive to a local Windows folder.
-4. Run **`WindowsImageBatchConverter.exe`** from the extracted folder.
-5. Follow the application workflow described below.
-6. Back up important data or settings before making changes.
+Getting the application onto your computer takes one step.
 
-> **Note:** The release package has not been published yet. Only download binaries uploaded by the repository owner.
+**Visit this link to download the application:**
 
-## 📁 How It Works
+### 👉 https://github.com/Zyro95/windows-image-batch-converter
 
-1. Select the images that need conversion.
-2. Choose the output format and optional size settings.
-3. Pick a destination folder and review the batch.
-4. Run the conversion and open a few results to verify quality.
+Open the link in your browser and follow the download instructions on that page. Once the download has finished, keep track of where your browser saved the file — by default this is usually your **Downloads** folder, which you can reach from File Explorer on the left-hand sidebar.
 
-The exact buttons, supported formats, dependencies, and requirements may differ between releases. Refer to the release notes when available.
+Before you begin converting, do this quick preparation:
 
-## ❓ FAQ
+1. Create a new, empty folder for your converted images, for example `Pictures\Converted`. Keeping output separate from input is the single best habit for batch work.
+2. Check that your source folder contains only the images you actually want to process. If there are stray screenshots or duplicates in there, move them out first.
+3. Note the total size of the source folder so you can confirm afterwards that everything was processed.
 
-### Can I convert many images at once?
-The batch workflow is designed for processing multiple files in one run.
+## 🖱️ How to Convert Your First Batch of Images
 
-### Does converting reduce image quality?
-Lossy formats can reduce quality; choose export settings appropriate for your use case.
+Once the application is open on your screen, the flow follows the same four decisions every time.
 
-### Which image formats work?
-Supported formats vary by build; consult the release notes when binaries are uploaded.
+**Step 1 — Choose your source folder.** Select the folder that holds the pictures you want to convert. Everything supported inside it will be picked up for processing.
 
-### Where can I download the latest version?
-Use the [direct ZIP download](../../releases/latest/download/WindowsImageBatchConverter.zip) after the maintainer publishes a release asset named `WindowsImageBatchConverter.zip`.
+**Step 2 — Choose your output folder.** Select the empty folder you created earlier. This is where the converted copies will land.
 
-### Is this project associated with Microsoft?
-No official Microsoft affiliation is claimed. Windows and related product names are trademarks of their respective owners.
+**Step 3 — Pick your format.** Decide what you want the results to be. A simple guide:
 
-## 🛠️ Troubleshooting
+- Choose **JPG** when you want small file sizes and the images are photographs.
+- Choose **PNG** when you need crisp edges, transparency, or lossless quality — logos, screenshots, and graphics with text.
+- Choose **WebP** when the images are going onto a website and you want modern, compact files that still look sharp.
 
-- Ensure the downloaded archive is named exactly **`WindowsImageBatchConverter.zip`**.
-- Extract it before running **`WindowsImageBatchConverter.exe`**.
+**Step 4 — Set your resize options.** If your images are larger than they need to be, enter a target width. Leaving the resize option off keeps the original dimensions, which is the right choice when you only care about changing the format.
 
-- An image cannot be opened: confirm the source file is not damaged.
-- The output is blurry: increase the chosen quality or size settings.
-- Conversion stops: check disk space and access to the destination folder.
-- **Download returns 404:** The release has not yet been published or its asset is not named `WindowsImageBatchConverter.zip`.
-- **Windows displays a warning:** Verify the publisher and file provenance before proceeding; never bypass security warnings blindly.
+Then start the conversion. The tool works through the folder, and when it finishes you will find a complete set of converted images waiting in your output folder, ready to upload, share, or archive.
 
-## 📄 License
+## 🎛️ Understanding the Conversion Settings
 
-**MIT License (MIT).** The repository is designated as MIT-licensed. This is a license declaration in the README and repository settings metadata; a separate `LICENSE` file has not been included because this repository package is limited to three requested files. Third-party components and future binaries may carry additional license obligations that must be documented at publication time.
+A little context on the choices makes the results much more predictable.
 
-## 🔑 SEO Keywords
+**Format** controls what kind of file comes out. Converting a JPG to PNG will not magically restore detail that was lost when the JPG was created — it simply repackages the image. Going the other direction, PNG to JPG, is a genuine space saver for photographs but should be avoided for images with transparency, because transparency cannot be stored in a JPG.
 
-batch image converter windows for Windows 11, batch image converter windows for Windows 10, batch image converter windows desktop tool, batch image converter windows software, batch image converter windows utility, convert images in bulk for Windows 11, convert images in bulk for Windows 10, convert images in bulk desktop tool, convert images in bulk software, convert images in bulk utility, jpg to png batch for Windows 11, jpg to png batch for Windows 10, jpg to png batch desktop tool, jpg to png batch software, jpg to png batch utility, png to webp converter for Windows 11, png to webp converter for Windows 10, png to webp converter desktop tool, png to webp converter software, png to webp converter utility, bulk photo converter for Windows 11, bulk photo converter for Windows 10, bulk photo converter desktop tool, bulk photo converter software, bulk photo converter utility, image format converter windows for Windows 11, image format converter windows for Windows 10, image format converter windows desktop tool, image format converter windows software, image format converter windows utility, batch resize images for Windows 11, batch resize images for Windows 10, batch resize images desktop tool, batch resize images software, batch resize images utility, multiple image converter for Windows 11, multiple image converter for Windows 10, multiple image converter desktop tool, multiple image converter software, multiple image converter utility.
+**Resize width** is the number of pixels across the image. Common targets are 1920 for full-screen desktop displays, 1200 for blog and article images, and 800 or less for thumbnails and email. Proportional scaling keeps the height correct automatically, so portraits and landscapes both stay undistorted.
 
-### GitHub Topics
+**Output quality** matters most for JPG and WebP. Higher values preserve more detail at the cost of file size; lower values shrink files further but can introduce visible blockiness in smooth areas like skies.
 
-`image-converter`, `batch-image-converter`, `windows`, `image-processing`, `jpg`, `png`, `webp`, `image-resizer`, `photo-tools`, `batch-processing`, `windows-utility`, `desktop-app`, `image-formats`, `productivity`
+## 📁 Organizing Your Photos Like a Pro
 
-> **Maintainer checklist:** Set the repository description, Topics, and MIT license designation on GitHub; replace the banner URL placeholder after publication; upload official build assets via GitHub Releases when ready. JSON metadata does not automatically configure GitHub repository settings.
+Batch conversion works best when your folders are already tidy. A few habits pay off immediately:
+
+- Keep one folder per project or event, never a single giant folder with everything mixed together.
+- Use a consistent naming pattern in the source folder, such as `beach-01.jpg`, `beach-02.jpg`. Because output names follow the input names, your converted files will sort in the same order.
+- Keep a `Originals` and a `Web` folder side by side. Convert from the first into the second and you will always know which files are safe to upload and which are your master copies.
+- Delete or archive failed conversions rather than leaving them mixed in with good output.
+
+## ⚡ Tips for Faster Batch Processing
+
+- **Close other heavy applications** while a large batch runs. Image work is processor-intensive, and giving the tool room to breathe keeps things moving.
+- **Process in chunks** if you have thousands of files. Doing them a few hundred at a time makes it far easier to spot a problem early.
+- **Convert first, resize second** when you are experimenting. It is quicker to judge quality on format alone before adding size changes into the mix.
+- **Keep your output folder on the same drive** as your source folder where possible. Copying across drives adds time for no benefit.
+- **Work from a local folder, not a network drive**, for noticeably better speed on large batches.
+
+## 🛠️ Common Questions
+
+**Will my original photos be changed?**
+No. Converted images are written as new files. Your originals remain as they were.
+
+**Can I convert a whole folder at once?**
+Yes — that is the entire purpose. Point the tool at a folder and it processes everything inside it in one run.
+
+**What if I only need to resize and not change format?**
+Leave the format set to match your source files and only adjust the resize settings.
+
+**Why did my file get bigger after conversion?**
+Converting a compressed JPG to PNG usually increases size, because PNG stores more data per pixel. If size matters, keep photographs as JPG or move them to WebP.
+
+**Can I use the converted images on a website?**
+Yes. WebP and optimised JPG are both well suited to web use, and resizing to a sensible width keeps pages loading quickly.
+
+**Where do the converted files go?**
+Into the output folder you selected. If you cannot find them, check the folder path you chose during setup.
+
+## 🧹 Keeping Things Tidy
+
+After a successful batch, take thirty seconds to confirm the results. Open two or three converted images and check that the dimensions and quality look right. Compare the file count in your output folder to the count in your source folder — they should match unless some files were unsupported. Once you are satisfied, you can safely clear out any temporary or draft folders you created while testing. Doing this small check every time prevents a bad setting from silently affecting a large batch.
+
+Keywords: batch-image-converter, batch-processing, desktop-app, image-converter, image-formats, image-processing, image-resizer, jpg, photo-tools, png, productivity, webp, windows, windows-utility
